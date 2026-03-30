@@ -1,0 +1,14 @@
+C:\Users\migue\Documents\!PROGRAMACIÓN\C#\Programación 1\Actividad de Herencia - 2\bin\Debug\net10.0\Actividad de Herencia - 2.exe
+C:\Users\migue\Documents\!PROGRAMACIÓN\C#\Programación 1\Actividad de Herencia - 2\bin\Debug\net10.0\Actividad de Herencia - 2.deps.json
+C:\Users\migue\Documents\!PROGRAMACIÓN\C#\Programación 1\Actividad de Herencia - 2\bin\Debug\net10.0\Actividad de Herencia - 2.runtimeconfig.json
+C:\Users\migue\Documents\!PROGRAMACIÓN\C#\Programación 1\Actividad de Herencia - 2\bin\Debug\net10.0\Actividad de Herencia - 2.dll
+C:\Users\migue\Documents\!PROGRAMACIÓN\C#\Programación 1\Actividad de Herencia - 2\bin\Debug\net10.0\Actividad de Herencia - 2.pdb
+C:\Users\migue\Documents\!PROGRAMACIÓN\C#\Programación 1\Actividad de Herencia - 2\obj\Debug\net10.0\Actividad de Herencia - 2.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\migue\Documents\!PROGRAMACIÓN\C#\Programación 1\Actividad de Herencia - 2\obj\Debug\net10.0\Actividad de Herencia - 2.AssemblyInfoInputs.cache
+C:\Users\migue\Documents\!PROGRAMACIÓN\C#\Programación 1\Actividad de Herencia - 2\obj\Debug\net10.0\Actividad de Herencia - 2.AssemblyInfo.cs
+C:\Users\migue\Documents\!PROGRAMACIÓN\C#\Programación 1\Actividad de Herencia - 2\obj\Debug\net10.0\Actividad de Herencia - 2.csproj.CoreCompileInputs.cache
+C:\Users\migue\Documents\!PROGRAMACIÓN\C#\Programación 1\Actividad de Herencia - 2\obj\Debug\net10.0\Actividad de Herencia - 2.dll
+C:\Users\migue\Documents\!PROGRAMACIÓN\C#\Programación 1\Actividad de Herencia - 2\obj\Debug\net10.0\refint\Actividad de Herencia - 2.dll
+C:\Users\migue\Documents\!PROGRAMACIÓN\C#\Programación 1\Actividad de Herencia - 2\obj\Debug\net10.0\Actividad de Herencia - 2.pdb
+C:\Users\migue\Documents\!PROGRAMACIÓN\C#\Programación 1\Actividad de Herencia - 2\obj\Debug\net10.0\Actividad de Herencia - 2.genruntimeconfig.cache
+C:\Users\migue\Documents\!PROGRAMACIÓN\C#\Programación 1\Actividad de Herencia - 2\obj\Debug\net10.0\ref\Actividad de Herencia - 2.dll
